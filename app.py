@@ -7,7 +7,7 @@ import plotly.express as px
 
 from pathlib import Path
 from datetime import date
-from dotenv import load_dotenv
+
 
 from supabase_client import get_supabase_client
 from auth import show_auth_page
@@ -17,7 +17,7 @@ from auth import show_auth_page
 # 1. APPLICATION CONFIGURATION
 # =====================================================
 
-load_dotenv()
+
 
 st.set_page_config(
     page_title="Life OS",

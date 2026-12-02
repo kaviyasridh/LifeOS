@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment secrets
+.env
+.env.*
+
+# User databases and personal data
+*.db
+*.sqlite
+*.sqlite3
+user_data/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
